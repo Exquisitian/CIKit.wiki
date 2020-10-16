@@ -17,20 +17,20 @@ Property wrapper is a very useful and convenient tool to attach additional logic
 
 ## Replacing
 
-`@Replacing` helps to remove the occurances of any character in a given `CharacterSet` from either a `String` or a `SubString`. 
+`@Replacing` helps to remove the occurrences of any character in a given `CharacterSet` from either a given `String` or `SubString`. 
 
 ```Swift
-// The occurances of any letter in the String will be replaces by "?".
+// The occurrences of any letter in the String will be replaced by "?".
 @Replacing(.letter, with: Character("?")) var phoneNumber = ""
 
 phoneNumber = "(000)" // phoneNumber is set to "(000)"
 
 phoneNumber = "000-1ey5b78" // phoneNumber is set to "000-1??5?78"
 ```
-If you don't specify which character to be replaced with, then the occurances of any letter will be removed from the String.
+If you don't specify which character to be replaced with, then the occurrences of any letter will be removed from the String.
 
 ```Swift
-// The occurances of any letter in the String will be removed.
+// The occurrences of any letter in the String will be removed.
 @Replacing(.letter) var phoneNumber = ""
 
 phoneNumber = "(000)" // phoneNumber is set to "(000)"
@@ -38,12 +38,12 @@ phoneNumber = "(000)" // phoneNumber is set to "(000)"
 phoneNumber = "000-exqui1234tian5678" // phoneNumber is set to "000-12345678"
 ```
 
-## Triming
+## Trimming
 
-`@Triming` helps to remove occurances in a given `characterSet` on both ends of a `String` or `Substirng`. It works exactly the same as the function `trimmingCharacters(in:)` except you only have to declare `@Triming` once upon declaration of a `String`.
+`@Triming` helps to remove occurrences in a given `CharacterSet` on both ends of a `String` or `Substring`. It works exactly the same as `String`'s function `trimmingCharacters(in:)` except you don't have to call it every time when you assign a new value to the string.
 
 ```Swift
-// The occurances of any white spaces in both ends of the String will be removed.
+// The occurrences of any white spaces in both ends of the String will be removed.
 @Triming(.whitespaces) var emailAddress = ""
 
 emailAddress = "abc@me.com" // emailAddress is set to "abc@me.com"
